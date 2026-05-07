@@ -1,0 +1,28 @@
+﻿@using Exam_2_Admin_Admin.Models
+@model Slider
+
+<div>
+    <h1 class="text-primary">Add Slider</h1>
+    <form asp-controller="Slider" asp-action="Create" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label asp-for="Title" class="form-label">Profession</label>
+            <input asp-for="Title" class="form-control" placeholder="Add Title...">
+            <span class="text-danger" asp-validation-for="Title"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Description" class="form-label">Category</label>
+            <input asp-for="Description" class="form-control" placeholder="Add Description...">
+            <span class="text-danger" asp-validation-for="Description"></span>
+        </div>
+    
+        <div class="mb-3">
+            <label asp-for="ImageFile" class="form-label">Image</label>
+            <!-- Əsas düzəliş buradadır: ImageUrl yox, ImageFile olmalıdır -->
+            <input asp-for="ImageFile" type="file" class="form-control">
+            <span class="text-danger" asp-validation-for="ImageFile"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>

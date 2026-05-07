@@ -1,0 +1,23 @@
+wwwroot\admin\assets\demo\chart-area-demo.js
+wwwroot\admin\assets\demo\chart-bar-demo.js
+wwwroot\admin\assets\demo\chart-pie-demo.js
+wwwroot\admin\assets\demo\datatables-demo.js
+wwwroot\admin\assets\img\error-404-monochrome.svg
+wwwroot\admin\css\styles.css
+wwwroot\admin\js\datatables-simple-demo.js
+wwwroot\admin\js\scripts.js
+wwwroot\uploads\sliders\b1e1cd19-2fae-4005-a574-212601caf15fmathias-reding-Zj7__tpHtew-unsplash.jpg
+wwwroot\uploads\sliders\8c2c5106-6902-43c4-b02d-217e60960679mathias-reding-Zj7__tpHtew-unsplash.jpg
+wwwroot\uploads\sliders\07d22d95-befd-4657-ae5d-3fa5cae88eb6mathias-reding-Zj7__tpHtew-unsplash.jpg
+wwwroot\uploads\sliders\6cc516a3-6dff-4044-8f5b-2504ac786a47mathias-reding-Zj7__tpHtew-unsplash.jpg
+wwwroot\uploads\sliders\2f2d8458-0883-4891-998b-5e480142c6f3mathias-reding-Zj7__tpHtew-unsplash.jpg
+wwwroot\uploads\sliders\e031ac7c-a265-4d7e-b213-90f5e7c7e0eemathias-reding-Zj7__tpHtew-unsplash.jpg
+wwwroot\uploads\sliders\c816b665-c6d4-467a-9a62-9e2746d3582fmathias-reding-Zj7__tpHtew-unsplash.jpg
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\assets\demo\chart-area-demo.js
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\assets\demo\chart-bar-demo.js
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\assets\demo\chart-pie-demo.js
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\assets\demo\datatables-demo.js
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\assets\img\error-404-monochrome.svg
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\css\styles.css
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\js\datatables-simple-demo.js
+C:\Users\User\source\repos\Exam-2 Admin Admin\Exam-2 Admin Admin\wwwroot\admin\js\scripts.js
